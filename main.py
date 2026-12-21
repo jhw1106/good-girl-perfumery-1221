@@ -21,7 +21,7 @@ On a 0.01 g scale, weigh into a clean glass bottle:
 - Vanilla absolute 0.95 g
 - Perfumer's alcohol (ethanol) 25.5 g
 
-Method: swirl the absolutes together first until they marry, then pour in the alcohol slowly and swirl again; never shake hard. Cap, label with today's date, and macerate 4 weeks in a cool dark cupboard, swirling daily through week one. The coffee-almond opening softens while tuberose and jasmine bloom over a tonka, cacao and vanilla base. Rest 2 days, then decant to a spray bottle, leaving sediment behind.
+Method: swirl the absolutes together first until they marry, then pour in the alcohol slowly and swirl again; never shake hard. Cap, date-label, and macerate 4 weeks in a cool dark cupboard, swirling daily through week one. The coffee-almond opening softens while tuberose and jasmine bloom over a tonka, cacao and vanilla base. Rest 2 days, then decant to a spray bottle, leaving sediment behind.
 
 Safety: patch-test before wearing — one spray inside the elbow, wait 24 hours, and stop if it itches or reddens. Keep away from eyes, broken skin, children and flames; alcohol burns. Public notes only, not the original formula."""
 
